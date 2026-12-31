@@ -1,5 +1,5 @@
 #!/bin/sh
-# Copyright (c) 2026 rezaie01 (habi).
+# Copyright (c) 2026 keramion.
 # SPDX-License-Identifier: Apache-2.0
 # Prints the facts for a handoff: repository, branch, commits, uncommitted files.
 # Reads only, apart from a "git fetch" to compare with the server.

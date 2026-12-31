@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Copyright (c) 2026 rezaie01 (habi) (https://github.com/rezaie01/skills)
+# Copyright (c) 2026 keramion (https://github.com/keramion/skills)
 # SPDX-License-Identifier: Apache-2.0
-# Cross-Council — initiated from Council (also authored by rezaie01).
+# Cross-Council — initiated from Council (also authored by keramion).
 # See LICENSE and NOTICE.
 #
 # Repro template for `xc run`.

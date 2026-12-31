@@ -8,7 +8,7 @@ description: >-
 ---
 
 <!--
-Copyright (c) 2026 rezaie01 (habi) (https://github.com/rezaie01/skills)
+Copyright (c) 2026 keramion (https://github.com/keramion/skills)
 SPDX-License-Identifier: Apache-2.0
 See LICENSE and NOTICE in the repository root.
 -->

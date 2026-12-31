@@ -5,7 +5,7 @@ argument-hint: "topic, or what the next session is for (or resume [topic])"
 ---
 
 <!--
-Copyright (c) 2026 rezaie01 (habi). See LICENSE and NOTICE in the repository root.
+Copyright (c) 2026 keramion. See LICENSE and NOTICE in the repository root.
 SPDX-License-Identifier: Apache-2.0
 Selected ideas (freshness header, suggested skills, argument-hint) inspired by
 Matt Pocock's MIT-licensed handoff skill.

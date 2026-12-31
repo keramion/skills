@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Self-tests for xc. Run: bash scripts/test-xc.sh   (exit 0 = all pass)
-# Copyright (c) 2026 rezaie01 (habi). See LICENSE and NOTICE.
+# Copyright (c) 2026 keramion. See LICENSE and NOTICE.
 # SPDX-License-Identifier: Apache-2.0
 set -u
 XC=$(cd "$(dirname "$0")" && pwd -P)/xc

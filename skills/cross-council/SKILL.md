@@ -10,7 +10,7 @@ description: >-
 ---
 
 <!--
-Copyright (c) 2026 rezaie01 (habi). Cross-council was initiated from council;
+Copyright (c) 2026 keramion. Cross-council was initiated from council;
 both are habi's ideas and work. See LICENSE and NOTICE.
 SPDX-License-Identifier: Apache-2.0
 -->

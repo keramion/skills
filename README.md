@@ -1,5 +1,5 @@
 <!--
-Copyright (c) 2026 rezaie01 (habi) (https://github.com/rezaie01/skills)
+Copyright (c) 2026 keramion (https://github.com/keramion/skills)
 SPDX-License-Identifier: Apache-2.0
 See LICENSE and NOTICE in the repository root.
 -->
@@ -16,7 +16,7 @@ around the `skills/<name>/SKILL.md` standard (compatible with **Antigravity**,
 skills/
 ├── .gitignore
 ├── AGENTS.md                          # Repo-wide provider-agnostic mandate and pre-push checks
-├── LICENSE                            # License — Copyright (c) 2026 rezaie01 (habi)
+├── LICENSE                            # License — Copyright (c) 2026 keramion
 ├── NOTICE                             # Authorship & provenance (Arch-Review, Council, Cross-Council, Handoff)
 ├── README.md
 ├── scripts/
@@ -101,6 +101,6 @@ symlink.
 
 ## Copyright & License
 
-Copyright (c) 2026 **rezaie01 (habi)**. `arch-review`, `council`, `cross-council`
-and `handoff` were conceived, initiated, and authored by rezaie01 (habi). See
+Copyright (c) 2026 **keramion**. `arch-review`, `council`, `cross-council`
+and `handoff` were conceived, initiated, and authored by keramion. See
 [LICENSE](./LICENSE) and [NOTICE](./NOTICE) for license terms and provenance.

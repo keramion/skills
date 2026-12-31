@@ -1,18 +1,18 @@
 NOTICE
 
-Copyright (c) 2026 rezaie01 (habi) (https://github.com/rezaie01/skills)
+Copyright (c) 2026 keramion (https://github.com/keramion/skills)
 
 This repository contains original agent skills conceived, initiated, and
-authored by rezaie01 (habi):
+authored by keramion:
 
 - Council (`skills/council/`): Multi-perspective 3-wave, 5-subagent council
-  architecture developed from rezaie01's original idea and time.
+  architecture developed from keramion's original idea and time.
 - Cross-Council (`skills/cross-council/`): Agent-agnostic cross-model
   collaboration skill and `xc` coordination engine, initiated directly from
-  Council and developed from rezaie01's original concept and direction.
+  Council and developed from keramion's original concept and direction.
 
 All copyright and authorship in the design, protocol, documentation, and
-accompanying tooling belong to rezaie01 (habi). AI coding assistants were used
+accompanying tooling belong to keramion. AI coding assistants were used
 only as implementation tools under the author's direction.
 
 Licensed under the Apache License, Version 2.0 (see LICENSE).
